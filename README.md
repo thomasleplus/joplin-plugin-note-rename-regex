@@ -1,6 +1,6 @@
 # Joplin Plugin: Note Rename by Regular Expression
 
-[![NPM](https://github.com/thomasleplus/joplin-plugin-note-rename-regex/workflows/NPM/badge.svg)](https://github.com/thomasleplus/joplin-plugin-note-rename-regex/actions?query=workflow:"NPM")
+[![NPM](https://github.com/thomasleplus/joplin-plugin-note-rename-regex/actions/workflows/npm.yml/badge.svg?branch=main)](https://github.com/thomasleplus/joplin-plugin-note-rename-regex/actions?query=workflow:"NPM"+branch:main)
 
 > [!NOTE]
 > This a forked version of the [Note Rename](/cuibonobo/joplin-plugin-note-rename)
