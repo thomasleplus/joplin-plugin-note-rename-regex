@@ -19,7 +19,7 @@
     "chalk": "6.0.1",
     "copy-webpack-plugin": "14.0.0",
     "fs-extra": "11.4.1",
-    "glob": "15.0.10",
+    "glob": "15.0.14",
     "tar": "8.2.2",
     "ts-loader": "10.0.0",
     "typescript": "7.1.2",
